@@ -20,9 +20,7 @@
     "xlsx": "^0.18.5",
     "date-fns": "^2.30.0",
     "clsx": "^1.2.1",
-    "better-sqlite3": "^8.7.0",
-    "pg": "^8.11.3",
-    "mongodb": "^6.2.0",
+    
     "@supabase/supabase-js": "^2.38.0"
   },
   "devDependencies": {
