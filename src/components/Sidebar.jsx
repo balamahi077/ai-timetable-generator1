@@ -38,7 +38,7 @@ const Sidebar = ({ isOpen, onToggle }) => {
   ];
 
   return (
-    <div className={`fixed left-0 top-0 h-full bg-white shadow-lg transition-all duration-300 z-30 ${
+    <div className={`fixed overflow-y-auto left-0 top-0 h-full bg-white shadow-lg transition-all duration-300 z-30 ${
       isOpen ? 'w-64' : 'w-16'
     }`}>
       {/* Header */}
@@ -120,14 +120,14 @@ const Sidebar = ({ isOpen, onToggle }) => {
         })()}
       </nav>
 
-      {/* Footer */}
+      {/* Footer 
       {isOpen && (
         <div className="absolute bottom-4 left-4 right-4">
           <div className="bg-gray-50 rounded-lg p-3">
             
           </div>
         </div>
-      )}
+      )}  */}
     </div>
   );
 };
